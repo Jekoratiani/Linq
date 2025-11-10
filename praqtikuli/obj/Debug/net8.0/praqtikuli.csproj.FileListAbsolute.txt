@@ -1,0 +1,14 @@
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\bin\Debug\net8.0\praqtikuli.exe
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\bin\Debug\net8.0\praqtikuli.deps.json
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\bin\Debug\net8.0\praqtikuli.runtimeconfig.json
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\bin\Debug\net8.0\praqtikuli.dll
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\bin\Debug\net8.0\praqtikuli.pdb
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\praqtikuli.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\praqtikuli.AssemblyInfoInputs.cache
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\praqtikuli.AssemblyInfo.cs
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\praqtikuli.csproj.CoreCompileInputs.cache
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\praqtikuli.dll
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\refint\praqtikuli.dll
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\praqtikuli.pdb
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\praqtikuli.genruntimeconfig.cache
+C:\Users\jekor\source\repos\praqtikuli\praqtikuli\obj\Debug\net8.0\ref\praqtikuli.dll
